@@ -1,0 +1,6 @@
+{
+  "name": "Vogueabulary",
+  "description": "An interactive digital wardrobe planner and AI stylist featuring beautiful oil-pastel aesthetics, curated color matching, custom hand-logo, and interactive outfit recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
